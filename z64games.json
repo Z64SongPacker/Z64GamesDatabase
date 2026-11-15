@@ -4707,6 +4707,7 @@
   },
   {
     "game": "Psychonauts 2",
+    "series": "Psychonauts Series",
     "logo": "https://cdn2.steamgriddb.com/logo_thumb/0f9a0878fcaf0dde29b4e487aa8bbb44.png"
   },
   {
@@ -5563,6 +5564,16 @@
     "series": "Classical Compositions",
     "logo": "https://fcsymphony.org/wp-content/uploads/2023/03/Claude_Debussy_atelier_Nadar.jpg",
     "short_name": "Debussy"
+  },
+  {
+    "game": "Psychonauts",
+    "series": "Psychonauts Series",
+    "logo": "https://cdn2.steamgriddb.com/logo_thumb/cdf1e288ca02272e717c9d5e4cb180bd.png"
+  },
+  {
+    "game": "Tekken 2",
+    "series": "Tekken Series",
+    "logo": "https://cdn2.steamgriddb.com/logo_thumb/da9a4775a844a249d2d41902a1e5cd27.png"
   },
   "__SENTINEL__: ONLY ADD ENTRIES ABOVE THIS LINE TO PREVENT MERGE CONFLICTS. Oh also, don't delete it please thank you <3"
 ]
