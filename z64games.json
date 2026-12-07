@@ -5575,5 +5575,11 @@
     "series": "Tekken Series",
     "logo": "https://cdn2.steamgriddb.com/logo_thumb/da9a4775a844a249d2d41902a1e5cd27.png"
   },
+  {
+    "game": "Pyotr Ilyich Tchaikovsky",
+    "series": "Classical Compositions",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Peter_Tschaikowski.jpg/250px-Peter_Tschaikowski.jpg",
+    "short_name": "Tchaikovsky"
+  },
   "__SENTINEL__: ONLY ADD ENTRIES ABOVE THIS LINE TO PREVENT MERGE CONFLICTS. Oh also, don't delete it please thank you <3"
 ]
