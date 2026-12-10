@@ -1957,22 +1957,22 @@
   },
   {
     "game": "Super Smash Bros.",
-    "series": "Super Smash Bros Series",
+    "series": "Super Smash Bros. Series",
     "logo": "https://i.imgur.com/Q7mX5ke.png"
   },
   {
     "game": "Super Smash Bros. Brawl",
-    "series": "Super Smash Bros Series",
+    "series": "Super Smash Bros. Series",
     "logo": "https://i.imgur.com/Cs3xSCg.png"
   },
   {
     "game": "Super Smash Bros. Melee",
-    "series": "Super Smash Bros Series",
+    "series": "Super Smash Bros. Series",
     "logo": "https://i.imgur.com/a8EGmqi.png"
   },
   {
     "game": "Super Smash Bros. Ultimate",
-    "series": "Super Smash Bros Series",
+    "series": "Super Smash Bros. Series",
     "logo": "https://i.imgur.com/VOcHNZ3.png"
   },
   {
@@ -3698,7 +3698,7 @@
   },
   {
     "game": "Super Smash Flash 2",
-    "series": "Super Smash Bros Series",
+    "series": "Super Smash Bros. Series",
     "logo": "https://cdn2.steamgriddb.com/logo_thumb/168411596e4c04bb30eaf83385d15c96.png"
   },
   {
@@ -4158,6 +4158,7 @@
   },
   {
     "game": "Pocky & Rocky 2",
+    "series": "Pocky & Rocky Series",
     "logo": "https://cdn2.steamgriddb.com/logo_thumb/3784b58223ea0143f88f024aa1c04b89.png"
   },
   {
@@ -5374,6 +5375,7 @@
   },
   {
     "game": "Pocky & Rocky",
+    "series": "Pocky & Rocky Series",
     "logo": "https://cdn2.steamgriddb.com/logo_thumb/c3f400862abb2668f9c0cbe39cbb2469.png"
   },
   {
@@ -5580,6 +5582,12 @@
     "series": "Classical Compositions",
     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Peter_Tschaikowski.jpg/250px-Peter_Tschaikowski.jpg",
     "short_name": "Tchaikovsky"
+  },
+  {
+    "game": "Super Smash Bros. for Nintendo 3DS & Wii U",
+    "series": "Super Smash Bros. Series",
+    "logo": "https://cdn2.steamgriddb.com/logo_thumb/bc573864331a9e42e4511de6f678aa83.png",
+    "short_name": "Super Smash Bros. 4"
   },
   "__SENTINEL__: ONLY ADD ENTRIES ABOVE THIS LINE TO PREVENT MERGE CONFLICTS. Oh also, don't delete it please thank you <3"
 ]
